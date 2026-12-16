@@ -1,4 +1,5 @@
-# Arcadia Gallery
+# Image Haus
+## pinterest style app (basic MVP)
 
 Sign up, create folders, upload images into them, browse each folder as a gallery, and open any image on its own page. Installable as a PWA.
 
