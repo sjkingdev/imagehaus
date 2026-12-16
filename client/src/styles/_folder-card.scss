@@ -1,0 +1,41 @@
+.folder-grid {
+  display: grid;
+  gap: 2rem 1.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+
+// The arch-topped cover is the signature shape of the app.
+.folder-card {
+  display: grid;
+  gap: 0.15rem;
+  color: var(--c-ink);
+  color: var(--c-bg);
+  text-decoration: none;
+
+  &__arch {
+    aspect-ratio: 4 / 5;
+    // border-radius: 999px 999px var(--radius) var(--radius);
+    border-radius: 16px;
+    overflow: hidden;
+    background: var(--c-surface);
+    border: 1px solid var(--c-line);
+    display: grid;
+    gap: 3px;
+    margin-bottom: 0.6rem;
+    transition: border-color 0.15s, transform 0.15s;
+
+    &--1 { grid-template-rows: 1fr; }
+    &--2 { grid-template-rows: 1fr 1fr; }
+    &--3 { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr;
+
+      .folder-card__img:first-child { grid-column: 1 / -1; }
+    }
+  }
+
+  &:hover &__arch { border-color: var(--c-primary); transform: translateY(-3px); }
+
+  &__img { width: 100%; height: 100%; object-fit: cover; min-height: 0; }
+  &__empty { place-self: center; color: var(--c-muted); font-size: 0.9rem; }
+  &__name { font-size: 1.2rem; overflow-wrap: anywhere; }
+  &__count { color: var(--c-muted); font-size: 0.9rem; }
+}

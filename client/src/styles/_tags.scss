@@ -1,0 +1,49 @@
+.chips, .tag-input__chips, .filter__tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.7rem;
+  border: 1px solid var(--c-line);
+  border-radius: 999px;
+  background: var(--c-surface);
+  color: var(--c-ink);
+  font: inherit;
+  font-size: 0.9rem;
+  text-decoration: none;
+
+  &--link:hover, &--button:hover { border-color: var(--c-primary); }
+  &--button { cursor: pointer; padding-block: 0.3rem; }
+  &--active { background: var(--c-primary); border-color: var(--c-primary); color: var(--c-primary-ink); }
+  &--removable { padding-right: 0.3rem; }
+
+  &__count { opacity: 0.65; font-size: 0.8rem; }
+
+  &__remove {
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font-size: 1.1rem;
+    line-height: 1;
+    cursor: pointer;
+    border-radius: 50%;
+    width: 1.3rem;
+    height: 1.3rem;
+
+    &:hover { background: var(--c-line); }
+  }
+}
+
+.tag-input { display: grid; gap: 0.5rem; }
+
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+
+  &__search { max-width: 16rem; }
+  &__clear { padding: 0.3rem 0.8rem; font-size: 0.9rem; }
+}

@@ -1,0 +1,6 @@
+$bp-sm: 600px;
+$bp-md: 900px;
+
+@mixin up($bp) {
+  @media (min-width: $bp) { @content; }
+}

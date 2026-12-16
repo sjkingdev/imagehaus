@@ -1,0 +1,30 @@
+@use 'mixins' as *;
+
+.page {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 4rem;
+
+  &__head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+  }
+
+  &__title { font-size: clamp(1.8rem, 4vw, 2.6rem); overflow-wrap: anywhere; }
+  &__lead { color: var(--c-muted); margin-top: 0.5rem; max-width: 60ch; }
+  &__actions { display: flex; gap: 0.5rem; }
+}
+
+.empty {
+  display: grid;
+  justify-items: start;
+  gap: 0.75rem;
+  padding: 2.5rem 0;
+
+  &__title { font-size: 1.6rem; }
+  &__text { color: var(--c-muted); max-width: 50ch; }
+}

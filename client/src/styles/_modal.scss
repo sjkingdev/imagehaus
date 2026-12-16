@@ -1,0 +1,13 @@
+.modal {
+  width: min(32rem, calc(100vw - 2rem));
+  padding: 0;
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius);
+  background: var(--c-surface);
+  color: var(--c-ink);
+
+  &::backdrop { background: rgb(8 14 22 / 0.6); }
+
+  &__panel { display: grid; gap: 1.25rem; padding: 1.5rem; }
+  &__title { font-size: 1.5rem; }
+}

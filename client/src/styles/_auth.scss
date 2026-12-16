@@ -1,0 +1,23 @@
+.auth {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+
+  &__panel {
+    width: 100%;
+    max-width: 26rem;
+    display: grid;
+    gap: 1.5rem;
+    padding: 2rem;
+    background: var(--c-surface);
+    border: 1px solid var(--c-line);
+    border-radius: 200px 200px var(--radius) var(--radius);
+    padding-top: 3.5rem;
+  }
+
+  &__brand { display: grid; gap: 0.6rem; justify-items: center; text-align: center; }
+  &__title { font-size: 1.8rem; }
+  &__lead { color: var(--c-muted); }
+  &__switch { text-align: center; color: var(--c-muted); }
+}
